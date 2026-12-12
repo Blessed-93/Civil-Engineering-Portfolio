@@ -1,27 +1,24 @@
-/* ==========================
-   DESIGN SYSTEM
-========================== */
-
 :root {
-  --color-background: #080B09;
-  --color-surface: #111713;
-  --color-surface-light: #1A241D;
+  --color-background: #0B0D0C;
+  --color-surface: #151917;
+  --color-surface-light: #1C221E;
 
-  --color-primary: #15803D;
+  --color-primary: #198754;
   --color-accent: #A3E635;
 
   --color-white: #FFFFFF;
   --color-text: #E5E7EB;
-  --color-muted: #A1AAA3;
+  --color-muted: #A3AAA5;
+
+  --color-border: #292F2B;
 
   --font-primary: 'Inter', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
 
   --transition: all 0.3s ease;
 }
 
-/* ==========================
-   GLOBAL RESET
-========================== */
+/* RESET */
 
 * {
   margin: 0;
@@ -31,15 +28,21 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 80px;
+  scroll-padding-top: 85px;
 }
 
 body {
-  background-color: var(--color-background);
+  background: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-primary);
-  line-height: 1.6;
+  line-height: 1.7;
   overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-white);
+  line-height: 1.2;
 }
 
 a {
@@ -47,16 +50,16 @@ a {
   color: inherit;
 }
 
-button {
-  font-family: inherit;
-}
-
 img {
   max-width: 100%;
   display: block;
 }
 
+button {
+  font-family: inherit;
+}
+
 ::selection {
-  background-color: var(--color-accent);
-  color: var(--color-background);
+  background: var(--color-primary);
+  color: white;
 }

@@ -8,32 +8,38 @@ const Hero = () => {
 
         <div className="row align-items-center min-vh-100">
 
-          {/* Introduction */}
+          {/* Professional Introduction */}
+
           <div className="col-lg-7">
 
             <div className="hero-content">
 
               <span className="hero-label">
-                <span className="status-dot"></span>
-                CIVIL ENGINEERING GRADUATE
+                CIVIL & STRUCTURAL ENGINEERING
               </span>
 
               <h1>
-                Building Ideas.
+                Solomon Vincent
                 <br />
-                <span>Engineering</span> the Future.
+                <span>Odhiambo.</span>
               </h1>
 
+              <h2 className="hero-profession">
+                Civil & Structural Engineer
+              </h2>
+
               <p className="hero-description">
-                Passionate about designing, developing and contributing
-                to sustainable infrastructure through innovative
-                engineering solutions.
+                Engineering professional with practical experience
+                in structural detailing, construction execution,
+                site operations and quality control. Focused on
+                contributing to reliable engineering solutions
+                and sustainable infrastructure development.
               </p>
 
               <div className="hero-buttons">
 
                 <a href="#projects" className="btn btn-primary-custom">
-                  Explore My Work
+                  View Projects
                   <ArrowUpRight size={18} />
                 </a>
 
@@ -43,32 +49,33 @@ const Hero = () => {
                   download
                 >
                   Download CV
-                  <Download size={18} />
+                  <Download size={17} />
                 </a>
 
               </div>
 
               <a href="#about" className="scroll-indicator">
-                <ArrowDown size={18} />
-                <span>Scroll to explore</span>
+                <ArrowDown size={17} />
+                <span>Explore Portfolio</span>
               </a>
 
             </div>
 
           </div>
 
-          {/* Image placeholder */}
+          {/* Professional Image */}
+
           <div className="col-lg-5">
 
             <div className="hero-image-wrapper">
 
               <div className="hero-image-placeholder">
-                <span>ENGINEERING</span>
-                <span>YOUR FUTURE</span>
+                <span>PROFESSIONAL</span>
+                <span>IMAGE</span>
               </div>
 
               <div className="hero-image-caption">
-                <span>01 / ENGINEERING PORTFOLIO</span>
+                CIVIL & STRUCTURAL ENGINEERING
               </div>
 
             </div>
